@@ -1,0 +1,26 @@
+{
+  "agent": "Argus",
+  "anchors": [
+    {
+      "at": "2026-12-15T21:29:46.240802+00:00",
+      "journal_entries": 226,
+      "head_hash": "e3839a338c3bc638b29ab23647ee04dd13694c3bc7d1e79af315ace857a390e6",
+      "prev_anchor_hash": "GENESIS",
+      "anchor_hash": "dc83658a7638afd2c942f1257b5009fa6fd9e27abde345195715b335aa919edb"
+    },
+    {
+      "at": "2026-12-15T21:37:55.727507+00:00",
+      "journal_entries": 231,
+      "head_hash": "ac320b14e586d0c1a5932cef4f01ec91dfb5b0ba9df63ac5f76a5cf80fd97cb3",
+      "prev_anchor_hash": "dc83658a7638afd2c942f1257b5009fa6fd9e27abde345195715b335aa919edb",
+      "anchor_hash": "81cad0ac253bea6a518966c6a0a8871ef3a275edd0df74b705c668ee3597675e"
+    },
+    {
+      "at": "2026-12-15T21:38:25.927402+00:00",
+      "journal_entries": 233,
+      "head_hash": "c227e7a993d9bde3ed2ac0888433eaaa1f6a15351c48afdba53f64952abbbaa4",
+      "prev_anchor_hash": "81cad0ac253bea6a518966c6a0a8871ef3a275edd0df74b705c668ee3597675e",
+      "anchor_hash": "377faecb473f285e6fc3a06a7d67f305a7889c46e37d1e531ee0a7823a59891f"
+    }
+  ]
+}
