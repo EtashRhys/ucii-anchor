@@ -889,6 +889,13 @@
       "head_hash": "ba76b01a836106d2008d7bf8d6a3792e677431dc65cf30a11812a07de5089b3b",
       "prev_anchor_hash": "d269f1f37d0e8172865ca054aaf7fddf9b83ca200c18b820e2d6d12d8cb636a3",
       "anchor_hash": "e4d23d40714425763cd61f1dda5fca07a73e4ba567c7d36bcd871af9bcdb1a21"
+    },
+    {
+      "at": "2026-12-20T12:38:01.689655+00:00",
+      "journal_entries": 1161,
+      "head_hash": "58306e2bf7a391f99e0ba203e4b7c6bfb6613ff40ebc9b2fe67ecd760a6a0eae",
+      "prev_anchor_hash": "e4d23d40714425763cd61f1dda5fca07a73e4ba567c7d36bcd871af9bcdb1a21",
+      "anchor_hash": "d928b8d87651f6c89c35c5331dbe29c0dc635fd7d4bf0ed86034183abbadc798"
     }
   ]
 }
