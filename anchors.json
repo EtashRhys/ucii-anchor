@@ -1295,6 +1295,20 @@
       "head_hash": "0d994427efeb897c9e67bad2658e54f16669a38ef6f279217e222be0f9eb3fdf",
       "prev_anchor_hash": "78826f911ae027ae260b00d1845e74a1dec0385b2c47b1d2bd2cc0e60bab823b",
       "anchor_hash": "48617ee23cc07480416eb2ec19dd4d2eb210c8f6d0343b38dc5965f32f06a6ec"
+    },
+    {
+      "at": "2026-12-22T22:41:54.490620+00:00",
+      "journal_entries": 1525,
+      "head_hash": "60b0ce60d79a4b153e877e793de4fc01b0745df1be3a3a47d7cfbf8990a7fa4f",
+      "prev_anchor_hash": "48617ee23cc07480416eb2ec19dd4d2eb210c8f6d0343b38dc5965f32f06a6ec",
+      "anchor_hash": "eb59672b936df763fcbd487e79be38e9b90a5c468dbf2328449c36967d63ce2a"
+    },
+    {
+      "at": "2026-12-22T22:46:51.835025+00:00",
+      "journal_entries": 1531,
+      "head_hash": "2a5559ec5fac9b5f36bf3b466388f45cc52fc9618111638acb60fcbdcb716670",
+      "prev_anchor_hash": "eb59672b936df763fcbd487e79be38e9b90a5c468dbf2328449c36967d63ce2a",
+      "anchor_hash": "5fe9cb28b7c4bba87f3d24ccc7a84e376ebc45b5f46eb4d2a277930ece51c055"
     }
   ]
 }
