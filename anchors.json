@@ -1960,6 +1960,13 @@
       "head_hash": "3db25906fa933f35fe77cdbc961e08fefffc264c8c612fa31b036cc733c61455",
       "prev_anchor_hash": "79743d5db4d4fa293191fd177a0cb322f18ca596d6bf8fced287f88006ca5060",
       "anchor_hash": "587a758208ace6f0d69db76548847ebc6cc34c429454ee58a64735d24a2bce3b"
+    },
+    {
+      "at": "2026-12-26T22:46:12.817814+00:00",
+      "journal_entries": 2119,
+      "head_hash": "91c182c0037c5b56e2749fe5aed9384f9fdd30341dcf95f88211b396f9ad8c27",
+      "prev_anchor_hash": "587a758208ace6f0d69db76548847ebc6cc34c429454ee58a64735d24a2bce3b",
+      "anchor_hash": "60ebb0aecd2f4a684645cc1913c146cb5f6673ae3e35120b62a455441b3727cb"
     }
   ]
 }
