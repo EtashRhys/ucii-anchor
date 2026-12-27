@@ -1974,6 +1974,13 @@
       "head_hash": "1fdf0a61b0873ad00f72d11808026c42fc8048b50ddcc62bd075e02512b97619",
       "prev_anchor_hash": "60ebb0aecd2f4a684645cc1913c146cb5f6673ae3e35120b62a455441b3727cb",
       "anchor_hash": "b1d9cfe70fcc0339a6958e9fd71b6ed5a8623c6ab8cf1ca0dbafaff313739ee1"
+    },
+    {
+      "at": "2026-12-27T00:46:38.681047+00:00",
+      "journal_entries": 2131,
+      "head_hash": "2adb889183121c93146ddd3954329250ff1a85c445993de8496e8c1c0ee2638b",
+      "prev_anchor_hash": "b1d9cfe70fcc0339a6958e9fd71b6ed5a8623c6ab8cf1ca0dbafaff313739ee1",
+      "anchor_hash": "912a4a1db3cd349ba3f68cdc908c600f2b5590c376959d64cc1d9c4b206da6ba"
     }
   ]
 }
