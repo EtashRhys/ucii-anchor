@@ -1981,6 +1981,13 @@
       "head_hash": "2adb889183121c93146ddd3954329250ff1a85c445993de8496e8c1c0ee2638b",
       "prev_anchor_hash": "b1d9cfe70fcc0339a6958e9fd71b6ed5a8623c6ab8cf1ca0dbafaff313739ee1",
       "anchor_hash": "912a4a1db3cd349ba3f68cdc908c600f2b5590c376959d64cc1d9c4b206da6ba"
+    },
+    {
+      "at": "2026-12-27T01:54:50.987604+00:00",
+      "journal_entries": 2137,
+      "head_hash": "694079c3a51cb678c254872207bc34cde9115c4701db33317532fe6c6b0dc865",
+      "prev_anchor_hash": "912a4a1db3cd349ba3f68cdc908c600f2b5590c376959d64cc1d9c4b206da6ba",
+      "anchor_hash": "e10387593f3bac67d4e2450bd8d9e73b719ef7e3a701cd6759b6cc44978a1012"
     }
   ]
 }
