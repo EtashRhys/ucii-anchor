@@ -2975,6 +2975,13 @@
       "head_hash": "0d6fe931c384c7e09024119060e22af68353eb19c6a2c518f250d38d5dc67c70",
       "prev_anchor_hash": "68331b20128b062536b5af27c9c55192a04b2eefe4d5a2f96cdc430d7f092335",
       "anchor_hash": "e6f3e39648d29739c155691343800e76ffbdd3dfd9d386361845ce51a3bfad96"
+    },
+    {
+      "at": "2027-01-02T03:18:26.320683+00:00",
+      "journal_entries": 3144,
+      "head_hash": "d72e3ec26db72442d8e933f788846f656c43e6e98d65350996c1c2ee6bbf90f3",
+      "prev_anchor_hash": "e6f3e39648d29739c155691343800e76ffbdd3dfd9d386361845ce51a3bfad96",
+      "anchor_hash": "3e60cc86e5d5732820612f24a5d861ec24889b5d71d89a4953339f059ef1ab14"
     }
   ]
 }
